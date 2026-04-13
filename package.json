@@ -1,0 +1,25 @@
+{
+  "name": "agent-council",
+  "version": "1.0.0",
+  "description": "Council of AI agents for brainstorming, debating, or collaborating on engineering tasks",
+  "main": "index.js",
+  "bin": {
+    "agent-council": "bin/cli.js",
+    "install-agent-council": "bin/cli.js"
+  },
+  "scripts": {
+    "dev": "node bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "skill"
+  ],
+  "author": "Shashwat Rathod",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "enquirer": "^2.4.1",
+    "fs-extra": "^11.2.0",
+    "ora": "^5.4.1"
+  }
+}

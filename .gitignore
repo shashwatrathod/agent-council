@@ -1,0 +1,6 @@
+.temp
+/docs/superpowers
+node_modules
+*/node_modules
+.claude
+.agents
